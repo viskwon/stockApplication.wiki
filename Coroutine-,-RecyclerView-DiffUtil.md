@@ -4,7 +4,7 @@
  https://github.com/viskwon/stockApplication/commit/9cced4215e2275ffe4ce1a2264be098e2b722c14
     
 
-class StockListDiffCallback :
+    class StockListDiffCallback :
         DiffUtil.ItemCallback<Stock>() { // DiffUtil use these method to acquire datas are changed.
 
         override fun areItemsTheSame(oldItem: Stock, newItem: Stock): Boolean {
