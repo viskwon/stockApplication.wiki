@@ -1,1 +1,2 @@
-RoomDatabase
+Dao - Data Access Object , DB data에 접근하기 위함 interface class 이걸 보고 Room이 DB 에 접근하기 위한 code 를 generate 함
+Entity file - DB 의 Table 에 대한 정보를 가지고 있는 파일 , table name , column 정보, 등등 이걸 토대로 Room 이 table 을 구성한다
