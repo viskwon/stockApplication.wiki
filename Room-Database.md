@@ -7,3 +7,16 @@ Entity file - DB 의 Table 에 대한 정보를 가지고 있는 파일 , table 
 
 DB에서 쓰는 Entity class 를 viewmodel 이나 view 단에서 data class 로 그대로 써도 될까 아니면 view 단위에 필요한 데이터를 따로 구성해야될까?
 entity 와 view 에서 쓰는 데이터가 차이가 없거나 1개정도 차이가 나도 따로 view 용 data class 를 구성해서 사용하는 게 좋을까? 추가 가공할것이 없으면 불필요하지 않을까??
+
+Room DB Version UP
+https://github.com/viskwon/stockApplication/commit/e1ab872b7e02afe0124ea536c83e8e2dff943470
+
+https://developer.android.com/training/data-storage/room/migrating-db-versions?hl=ko
+
+Drop and re-create 전략
+1.Create new table
+2.Copy data
+3.Drop old table
+4.Rename new into old
+
+
