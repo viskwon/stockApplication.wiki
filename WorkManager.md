@@ -2,6 +2,7 @@
 
 https://developer.android.com/topic/libraries/architecture/workmanager/basics?hl=ko
 https://developer.android.com/topic/libraries/architecture/workmanager/advanced
+Debugging - https://developer.android.com/topic/libraries/architecture/workmanager/how-to/debugging
 
 
 **`주의점 및 개발팁`**
