@@ -26,3 +26,7 @@ https://developer.android.com/training/data-storage/room/migrating-db-versions#g
 https://github.com/viskwon/stockApplication/commit/ca18a98d6a7c6c428b2a42acf7df0c6021350f32
 
 해당 commit 이 scheme 자동 export 한 코드로 최신의 db scheme 를 만들어준다.
+
+migration 은 당연히 room에 정의된 migration 을 모두 탄다
+version 2>5 로 갈때 
+Migration 2>3 Migration 3>4 Migration 4>5 가 순서로 불리며 최신버젼으로 migration 된다
