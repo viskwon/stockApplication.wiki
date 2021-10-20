@@ -20,3 +20,9 @@ Drop and re-create 전략
 4.Rename new into old
 
 
+
+https://developer.android.com/training/data-storage/room/migrating-db-versions#groovy
+마이그레이션과 마이그레이션 테스트 방법
+https://github.com/viskwon/stockApplication/commit/ca18a98d6a7c6c428b2a42acf7df0c6021350f32
+
+해당 commit 이 scheme 자동 export 한 코드로 최신의 db scheme 를 만들어준다.
