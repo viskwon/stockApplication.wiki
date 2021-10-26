@@ -23,3 +23,35 @@ Fragment
 View
 Service
 BroadcastReceiver
+
+
+
+Inject interface instances with @Binds
+Consider the AnalyticsService example. If AnalyticsService is an interface, then you cannot constructor-inject it. Instead, provide Hilt with the binding information by creating an abstract function annotated with @Binds inside a Hilt module.
+
+The @Binds annotation tells Hilt which implementation to use when it needs to provide an instance of an interface.
+
+The annotated function provides the following information to Hilt:
+
+The function return type tells Hilt what interface the function provides instances of.
+The function parameter tells Hilt which implementation to provide.
+
+interface 는 bind로
+
+
+
+Inject instances with @Provides
+Interfaces are not the only case where you cannot constructor-inject a type. Constructor injection is also not possible if you don't own the class because it comes from an external library (classes like Retrofit, OkHttpClient, or Room databases), or if instances must be created with the builder pattern.
+
+Consider the previous example. If you don't directly own the AnalyticsService class, you can tell Hilt how to provide instances of this type by creating a function inside a Hilt module and annotating that function with @Provides.
+
+The annotated function supplies the following information to Hilt:
+
+The function return type tells Hilt what type the function provides instances of.
+The function parameters tell Hilt the dependencies of the corresponding type.
+The function body tells Hilt how to provide an instance of the corresponding type. Hilt executes the function body every time it needs to provide an instance of that type.
+
+external library 등은 provides 로 
+
+
+
