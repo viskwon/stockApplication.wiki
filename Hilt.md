@@ -53,5 +53,9 @@ The function body tells Hilt how to provide an instance of the corresponding typ
 
 external library 등은 provides 로 
 
-
+scope 
+Scoping a binding to a component can be costly because the provided object stays in memory until that component is destroyed. Minimize the use of scoped bindings in your application. It is appropriate to use component-scoped bindings for bindings with an internal state that requires that same instance to be used within a certain scope, for bindings that need synchronization, or for bindings that you have measured to be expensive to create.
+기본적으로 scope 가 없어서 object 가 필요할때마다 생성해서 inject 해준다.
+scope 를 통해 object 가 어느 boundary 에서 같이 쓰일지 결정하는데 해당 scope 가 살아 있는 동안 메모리에 올라가 있는 것이므로 잘 판단해서 쓰기 
+생성에 load 가 많거나 특정 범위에서 같이 쓰여야 하는 경우 scope 를 지정하여 쓰기
 
